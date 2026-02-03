@@ -1,5 +1,5 @@
 - **Cómo puedo hacer un release de este proyecto?**
-    - Tenemos un fichero en el proyecto dedicado al despliegue en distintas plataformas, visitable clickando [aquí](https://github.com/rilojuancana-dot/t4_1/blob/main/guia_de_despliegue.md).
+    - Tenemos una página dedicando a esto en esta misma wiki, visitable clickando [aquí](https://github.com/rilojuancana-dot/t4_1/blob/main/guia_de_despliegue.md) o yendo al apartado **Guía de despliegue**.
 
 - **Es posible cambiar la lista de productos registrados en la aplicación?**
     - No es posible directamente desde la aplicación, pero sabiendo un poco de *dart* es posible cambiarlo en el fichero [ProductoScreen.dart](https://github.com/rilojuancana-dot/t4_1/blob/main/lib/view/ProductoScreen.dart).
