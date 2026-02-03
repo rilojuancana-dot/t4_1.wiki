@@ -1,0 +1,3 @@
+- Explicación aplicación 
+- Preguntas frecuentes 
+- Contacto y soport
